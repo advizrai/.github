@@ -34,7 +34,7 @@ We work across real estate, healthcare, professional services, and B2B operation
 
 1. **Map the work.** Find the hours and decisions worth automating, and measure them.
 2. **Build on your own setup.** Each client gets its own repository, database and deployment.
-3. **Train the team.** A weekly session with the people who will use it, until they do.
+3. **Train the team.** One person at a time, on their own work, with office hours every week, until they use it.
 4. **Keep improving it.** Your engineer stays on it for as long as you're with us.
 
 ## Where it lives
