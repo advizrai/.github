@@ -23,7 +23,7 @@ Do not open an issue. Follow [SECURITY.md](SECURITY.md).
 
 ## You want to work with us
 
-[Book a strategy call](https://calendly.com/advizrconsulting/ai-strategy-call) or email
+[Book a call](https://advizr.ca/book) or email
 [info@advizr.ca](mailto:info@advizr.ca).
 
 ## Everything else
