@@ -1,19 +1,17 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="banner-light.svg">
-  <img alt="Advizr" src="banner-light.svg" width="100%">
+  <img alt="Advizr. The AI operating layer for enterprises." src="banner-light.svg" width="100%">
 </picture>
 
-# You will have superpowers.
-
-**AI transformation for businesses that refuse to fall behind.**
+# Every person gets an AI team that knows the firm.
 
 [![Website](https://img.shields.io/badge/Website-advizr.ca-14130F?style=flat-square)](https://advizr.ca)
 [![Docs](https://img.shields.io/badge/Docs-docs.advizr.ca-14130F?style=flat-square)](https://docs.advizr.ca)
-[![Book a strategy call](https://img.shields.io/badge/Book%20a%20strategy%20call-E66A6A?style=flat-square)](https://calendly.com/advizrconsulting/ai-strategy-call)
+[![Book a call](https://img.shields.io/badge/Book%20a%20call-E66A6A?style=flat-square)](https://advizr.ca/book)
 [![Email](https://img.shields.io/badge/info%40advizr.ca-14130F?style=flat-square)](mailto:info@advizr.ca)
 
-You get production AI systems running in your business, and your team trained to run and extend them. Build and educate, at the same time. Not consulting-then-leave. Not tools nobody adopts.
+You get three layers in one monthly retainer: the Advizr Platform, custom AI systems built on top of it, and forward deployed engineers who build them and train your team until they use them.
 
 Based in Vancouver, BC, Canada.
 
@@ -27,23 +25,23 @@ Based in Vancouver, BC, Canada.
 | Answer customers without you | Support assistants wired into your real data |
 | Fill the pipeline | Lead-generation and cold-outreach systems |
 | See the business in real time | Analytics dashboards built on your numbers |
-| Make sharper calls | AI strategy and CEO coaching |
-| Run it without us | Team training and change management |
+| Make sharper calls | AI strategy with your forward deployed engineer |
+| Get your whole team using it | Training and change management, every week |
 
 We work across real estate, healthcare, professional services, and B2B operations.
 
 ## How we work
 
-1. **Map the work.** Find the hours and decisions worth automating.
-2. **Deploy production systems.** Real infrastructure, your data, your stack.
-3. **Train the team.** Your people learn to operate, extend, and own what we ship.
-4. **Hand off the keys.** You keep running after we leave.
+1. **Map the work.** Find the hours and decisions worth automating, and measure them.
+2. **Build on your own setup.** Each client gets its own repository, database and deployment.
+3. **Train the team.** A weekly session with the people who will use it, until they do.
+4. **Keep improving it.** Your engineer stays on it for as long as you're with us.
 
 ## Where it lives
 
-**The Academy** covers the educate half. AI foundations, prompt engineering, workflow optimization, and AI leadership for owners.
+**The Platform** is where it runs day to day: chat with your AI team, agents, workflows, and a brain that holds what your firm knows.
 
-**The Platform** is where it runs day to day. Chat, goal tracking, docs, proposals, learning, and scheduling.
+**The Academy** is our free course, From Prompt to System: 38 short lessons, one real job built as you go. [advizr.ca/academy](https://advizr.ca/academy)
 
 ## Explore
 
@@ -51,9 +49,9 @@ We work across real estate, healthcare, professional services, and B2B operation
 |---|---|
 | Website | [advizr.ca](https://advizr.ca) |
 | Docs | [docs.advizr.ca](https://docs.advizr.ca) (source: [advizr-docs](https://github.com/advizrai/advizr-docs)) |
-| Book a strategy call | [calendly.com/advizrconsulting](https://calendly.com/advizrconsulting/ai-strategy-call) |
+| Book a call | [advizr.ca/book](https://advizr.ca/book) |
 | Email | [info@advizr.ca](mailto:info@advizr.ca) |
 
 ---
 
-*2x ROI in 90 days, or we work for free. No long-term contracts.*
+*Your custom strategy and systems, delivered in under a month. Your named people using them every week by day 30. Or we keep working for free until both are true.*

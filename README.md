@@ -36,11 +36,11 @@ the agency knowledge base for how to reach it.
 
 - Never name a private client or a private repo in this repo. It is public. Speak to verticals
   generally. The full standard is `handbook/15-github-org-profile.md` in the agency knowledge base.
-- Public copy follows `handbook/brand-positioning.md`. The headline is "You will have superpowers."
-  and the subhead is "AI transformation for businesses that refuse to fall behind." Do not invent a
-  third tagline.
-- No fabricated testimonials and no invented metrics. The only quantified line is the guarantee,
-  which is an offer rather than a client result.
+- Public copy follows `handbook/brand-positioning.md`. The headline, in the banner, is "The AI operating
+  layer for enterprises." and the line under it is "Every person gets an AI team that knows the
+  firm." Do not invent a third.
+- No fabricated testimonials and no invented metrics. The only quantified line is the one
+  promise, copied word for word from `handbook/brand-positioning.md`. Never an ROI multiple.
 - Changing a health file here changes the default for every repo in the org that lacks its own copy.
   A repo with its own `CONTRIBUTING.md` always wins.
 
